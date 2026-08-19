@@ -7,7 +7,7 @@ A web-based quantitative risk dashboard that performs Monte Carlo simulations to
 * **Language:** Python
 * **Frontend:** Streamlit
 * **Data & Math:** NumPy, yfinance (Yahoo Finance API)
-* **Visualization:** Matplotlib
+* **Visualisation:** Matplotlib
 
 ## How to Run Locally
 1. Clone this repository.
